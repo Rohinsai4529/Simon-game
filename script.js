@@ -85,6 +85,7 @@ function gameOver() {
   userseq = [];
   currentlevel = 0;
   game1 = false;
+  highestScore=0;
 
   // On mobile: show Start button
   if (window.innerWidth <= 600) {
